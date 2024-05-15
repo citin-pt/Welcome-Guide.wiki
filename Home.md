@@ -2,9 +2,8 @@
 ![logo citin](https://github.com/citin-pt/Welcome-Guide/blob/main/wiki_images/logo2_citin.png)
 ***
 
-## Hey there! 
-We're students of MESW (Master in Software Engineering) at FEUP (Faculdade de Engenharia da Universidade do Porto). 
-We're developing a collaborative whiteboard web app for LES (Software Engineering Laboratory) discipline named Collaboard.
+## About CiTin!
+CiTin is a scientific, technological, and technical assistance association, non-profit and of private nature. It aims to develop Applied R&D, Technology Transfer and Advanced Training Activities, operating as a driving force for innovation in the industrial ecosystem, at a reginal, national and international level.
 ***
 
 ## ATeam - FEUP MESW LES 
