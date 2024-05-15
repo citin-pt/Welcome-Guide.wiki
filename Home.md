@@ -4,21 +4,19 @@
 
 ## About CiTin!
 CiTin is a scientific, technological, and technical assistance association, non-profit and of private nature. It aims to develop Applied R&D, Technology Transfer and Advanced Training Activities, operating as a driving force for innovation in the industrial ecosystem, at a reginal, national and international level.
+
+Experts in: 
+![logo citin](https://github.com/citin-pt/Welcome-Guide/blob/main/wiki_images/citin_activities.png)
 ***
 
-## ATeam - FEUP MESW LES 
+## ATeam - CITIN
  
-* Adalberto Brito - up198200417
-* Duarte Gomes – up201608843
-* João Gomes – up201607824
-* Marco Rodrigues – up201600481
-* Nuno Barros – up201607827
-* Rolando Azevedo – up201607831
+* a
+* b
+b
 
 ## Jenkins Access
  * http://les16a.fe.up.pt:8080/
- * User: teama
- * PWD: lesteama2016
  
 
 ## Staging Server (For Acceptance Testing)
