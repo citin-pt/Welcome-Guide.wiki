@@ -1,4 +1,4 @@
-# Welcome the the Citin´s wiki"
+***
 ![logo citin](https://github.com/citin-pt/Welcome-Guide/blob/main/wiki_images/logo2_citin.png)
 ***
 
