@@ -24,22 +24,3 @@ We are experts in:
 * Circular Economy
 * Eco-Innovation
 
-
-## ATeam - CITIN
- 
-* a
-* b
-b
-c
-
-## Jenkins Access
- * http://les16a.fe.up.pt:8080/
- 
-
-## Staging Server (For Acceptance Testing)
- * http://les16a.fe.up.pt:80/
- * API: https://www.getpostman.com/collections/753e3abc6bd45e868e7e
-
-## Production Server
- * http://les16a.fe.up.pt:81/
- * API: https://www.getpostman.com/collections/753e3abc6bd45e868e7e
